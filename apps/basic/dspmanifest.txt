@@ -1,5 +1,38 @@
-pwl
-pwlb
-mix
+# Ugens for the PyArco demo (python25/init.py in the pyarco repo).
+# Names ending in * build both audio- and block-rate variants.
+# Math/unary ugens (mult, add, hz_to_step, ...) are always included.
+# envelopes
+pwl*
+pwe*
+# oscillators
 sine*
+tableosc*
+# mixing / routing
+mix
+route
+blend*
+fader
+smoothb
+# math extras
 mult*
+multx
+dnsampleb
+dualslewb
+# effects
+delay
+feedback
+allpass
+reson*
+lowpass*
+stdistr
+granstream
+olapitchshift
+pv
+fileplay
+# analysis
+vu
+trig
+yin
+chorddetect
+spectralcentroid
+spectralrolloff
