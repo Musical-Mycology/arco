@@ -21,7 +21,7 @@ class Sum(Ugen):
                          'wrap', 1 if wrap else 0, "i")
         arco.register_action(self, ACTION_REM, self, "action_rem")
 
-    def action_rem(self, status, uid, parameters):
+    def action_rem(self, status, uid, *parameters):
         # find input with uid if any -- similar to mix but inputs
         # directly map to ugens:
         # print(f"Sum.action_rem: status {status}, uid {uid}, "
@@ -73,7 +73,7 @@ class Sumb(Ugen):
                          'wrap', 1 if wrap else 0, "i")
         arco.register_action(self, ACTION_REM, self, "action_rem")
 
-    def action_rem(self, status, uid, parameters):
+    def action_rem(self, status, uid, *parameters):
         # find input with uid if any -- similar to mix but inputs
         # directly map to ugens:
         # print(f"Sumb.action_rem: status {status}, uid {uid}, "
